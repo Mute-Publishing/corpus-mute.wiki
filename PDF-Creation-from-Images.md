@@ -1,5 +1,3 @@
-# PDF Creation from Images
-
 SW 22 Sept 2016 - free and open source, Linux based workflow
 
 ## Scan and image batch cleanup
