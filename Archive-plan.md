@@ -16,6 +16,7 @@ Phase #1 (May 2025): Discovery - Setup, scoping, and data modelling
 1. Basic catalogue using Wikidata, Wikibase Cloud, Wikimedia Commons, Zenodo Community, Zotero Community
 1. Create tasks, areas of responsibility, and traing material
 1. Create an overall iterative plan for moving to phase #2
+1. Create Wikimedia Group
 1. Run weekly archive sessions
 1. Hold in-person working meetings for 'Hacks'?
 
