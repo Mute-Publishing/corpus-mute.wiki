@@ -2,7 +2,7 @@
 
 ## Archive Plan
 
-* Archive plan - [>May 2025](archive plan)
+* Archive plan - [>May 2025](Archive-plan)
 
 ## Pages (image scanning)
 
