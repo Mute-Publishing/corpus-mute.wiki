@@ -4,7 +4,13 @@
 
 * Archive plan - [>May 2025](Archive-plan)
 
-## Pages (image scanning)
+## Work log
+
+* [Work log](work‐log)
+
+## Guides and training
+
+### Pages (image scanning)
 
 * [PDF Creation from images](PDF-Creation-from-Images)
 
